@@ -1,0 +1,10 @@
+/* index.css */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eef;
+}
+.App {
+  text-align: center;
+  padding: 30px;
+}
